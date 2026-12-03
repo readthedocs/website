@@ -179,3 +179,17 @@ See templates/pages/basic for more.
   <i class="fad fa-square-dollar violet icon"></i>
   <span class="ui violet text">Business feature</span>
 {% endmacro %}
+
+{# A one-line announcement bar with a link to more details. #}
+{% macro announcement(url, title, text, icon="fa-sparkles", link_text="Read the post") %}
+  <div class="ui padded container">
+    <div class="ui info small center aligned message">
+      <i class="fad {{ icon }} icon"></i>
+      <strong>{{ title }}</strong>
+      <span>{{ text }}</span>
+      <a href="{{ url }}">
+        <strong>{{ link_text }} <i class="fas fa-arrow-right icon"></i></strong>
+      </a>
+    </div>
+  </div>
+{% endmacro %}

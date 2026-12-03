@@ -18,6 +18,13 @@
   {% import "partials/technical.html" as technical %}
 
   {% block homepage_notification %}
+  {# Temporary, and only on the homepage since it isn't dismissible. #}
+  {{ basic.announcement(
+       SITEURL ~ "/blog/2026/11/direct-upload/",
+       "New: direct upload.",
+       "Build your docs anywhere and host them on Read the Docs.",
+       icon="fa-cloud-arrow-up",
+  ) }}
   {% endblock homepage_notification %}
 
   {% block homepage_callout_wrapper %}
