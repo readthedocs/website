@@ -180,16 +180,15 @@ See templates/pages/basic for more.
   <span class="ui violet text">Business feature</span>
 {% endmacro %}
 
-{# A one-line announcement bar with a button linking to more details. #}
-{% macro announcement(url, title, text, icon="fa-sparkles", button="Read the post") %}
+{# A one-line announcement bar with a link to more details. #}
+{% macro announcement(url, title, text, icon="fa-sparkles", link_text="Read the post") %}
   <div class="ui padded container">
     <div class="ui info small center aligned message">
       <i class="fad {{ icon }} icon"></i>
       <strong>{{ title }}</strong>
       <span>{{ text }}</span>
-      <a class="ui mini primary button" href="{{ url }}">
-        {{ button }}
-        <i class="fas fa-arrow-right icon"></i>
+      <a href="{{ url }}">
+        <strong>{{ link_text }} <i class="fas fa-arrow-right icon"></i></strong>
       </a>
     </div>
   </div>
