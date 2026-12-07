@@ -35,6 +35,7 @@
 
     {% call comparison.feature_table(other_img="/images/netlify-logo.svg", other_img_alt="Netlify logo") %}
     {{ comparison.feature_row("Build your site on the cloud", "Generate your site's content on the cloud", "fa-gears", on_other=True) }}
+    {{ comparison.feature_row("Bring your own build", "Upload documentation built in your own CI", "fa-cloud-arrow-up", on_other=True) }}
     {{ comparison.feature_row("Deploy previews", "Solve style issues before deploying", "fa-rocket-launch", on_other=True) }}
     {{ comparison.feature_row("Static hosting", "Publish any static content", "fa-page", on_other=True) }}
     {{ comparison.feature_row("Custom 404 pages", "Style 404 pages with context-related information", "fa-xmark", on_other=True) }}

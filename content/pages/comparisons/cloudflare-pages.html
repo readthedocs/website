@@ -35,6 +35,7 @@
 
     {% call comparison.feature_table(other_img="/images/cloudflare-pages-logo.svg", other_img_alt="Cloudflare Pages logo") %}
     {{ comparison.feature_row("Build your site on the cloud", "Generate your site's content on the cloud", "fa-gears", on_other=True) }}
+    {{ comparison.feature_row("Bring your own build", "Upload documentation built in your own CI", "fa-cloud-arrow-up", on_other=True) }}
     {{ comparison.feature_row("Deploy previews", "Solve style issues before deploying", "fa-rocket-launch", on_other=True) }}
     {{ comparison.feature_row("Page analytics", "Understand how people browse your documentation", "fa-chart-mixed", on_other=True) }}
     {{ comparison.feature_row("Redirects", "Redirect users to the right page", "fa-arrows-turn-right", on_other=True) }}
