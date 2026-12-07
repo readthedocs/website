@@ -11,6 +11,7 @@
 {% import "partials/basic.html" as basic %}
 {% import "partials/homepage.html" as homepage %}
 {% import "partials/features.html" as features %}
+{% import "partials/technical.html" as technical %}
 
 <section>
   <div class="ui horizontally very padded container">
@@ -292,6 +293,53 @@
           </div>
         </div>
       {% endblock building_details %}
+
+      {% block building_details_upload %}
+        <div class="middle aligned left aligned eight wide computer sixteen wide tablet sixteen wide mobile column">
+          <div class="ui very padded large basic segment">
+
+            <h4 class="ui header">
+              <i class="fad fa-cloud-arrow-up primary icon"></i>
+              <span class="content">
+                Bring your own build
+              </span>
+            </h4>
+
+            {% markdown %}
+            Build your documentation in **your own CI** and upload the result with **direct upload**.
+            Use any tool, and keep the secrets your build needs inside your pipeline.
+
+            Uploaded documentation is hosted like any other project,
+            with **versions**, **pull request previews**, and **search**.
+            {% endmarkdown %}
+
+            <a href="https://docs.readthedocs.com/platform/stable/guides/build/direct-upload.html" class="ui basic primary button">
+              <i class="fad fa-book icon"></i>
+              Learn more about direct upload
+            </a>
+
+          </div>
+        </div>
+
+        <div class="middle aligned left aligned eight wide computer sixteen wide tablet sixteen wide mobile column">
+          <div class="ui basic segment">
+            {% call technical.code_block(title="<code>.github/workflows/docs.yaml</code>", icon="fa-file") %}
+            {% markdown %}
+            {% raw %}
+            ```yaml
+            # After the step that builds your docs
+            - uses: readthedocs/upload-action@v1
+              with:
+                token: ${{ secrets.READTHEDOCS_TOKEN }}
+                html: _build/html
+            ```
+            {% endraw %}
+            {% endmarkdown %}
+            {% endcall %}
+          </div>
+        </div>
+
+      {% endblock building_details_upload %}
 
     </div>
   </div>
