@@ -183,6 +183,11 @@
             href="/tools/mkdocs/">MkDocs</a></strong>, <strong>Docusaurus</strong>, and more.
         {% endcall %}
 
+        {% call homepage.feature_detail_item(header="Bring your own build", icon="fad fa-cloud-arrow-up") %}
+        Build your documentation in your own CI and upload it to Read the Docs with <strong><a
+            href="https://docs.readthedocs.com/platform/stable/guides/build/direct-upload.html">direct upload</a></strong>.
+        {% endcall %}
+
         {% call homepage.feature_detail_item(header="AI agent integration", icon="fad fa-user-robot") %}
         Support for llms.txt, Markdown content negotiation, and agent skills make your documentation ready for any AI
         tool.
@@ -195,6 +200,10 @@
         {% call homepage.feature_detail_item(header="Versioned docs", icon="fad fa-layer-group") %}
         Match your product release cycle with multiple versions of your docs. Automatically build versions from any
         branch or tag.
+        {% endcall %}
+
+        {% call homepage.feature_detail_item(header="Integrated search", icon="fad fa-magnifying-glass") %}
+        Help readers find answers with search-as-you-type across all of your documentation.
         {% endcall %}
 
         {% call homepage.feature_detail_item(header="Private repository support", icon="fad fa-lock", business=True) %}
