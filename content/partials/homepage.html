@@ -46,3 +46,16 @@
     </div>
   </div>
 {% endmacro %}
+
+{# A headline feature: copy on the left, a screenshot on the right. #}
+{% macro feature_highlight(header, image, image_alt) %}
+  <div class="ui stackable centered middle aligned grid">
+    <div class="seven wide computer eight wide tablet column">
+      <h2 class="ui header">{{ header }}</h2>
+      {{ caller() }}
+    </div>
+    <div class="eight wide computer eight wide tablet column">
+      <img src="{{ image }}" class="ui rounded bordered fluid image" alt="{{ image_alt }}" />
+    </div>
+  </div>
+{% endmacro %}
